@@ -9,7 +9,7 @@ layout: page
 : Performance of _ILDIO_ by Ensemble Musikfabrik (cond. Peter Rundel) @ WDR Köln (DE).
 
 22 February 2027
-: A Chamber Portrait – Music by Bethan Morgan-Williams, performed by members of Ensemble Musikfabrik (cond. Christian Eggen) @ Studio des Ensemble Musikfabrik, Köln (DE).
+: A Chamber Portrait – Music by Bethan Morgan-Williams, performed by members of Ensemble Musikfabrik (cond. Christian Eggen) @ Studio des Ensemble Musikfabrik, Köln (DE). [About](https://www.musikfabrik.eu/en/calendar/montagskonzert-portraitkonzert-bethan-morgan-williams/)
 
 ---
 
