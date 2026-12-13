@@ -9,7 +9,7 @@ layout: page
 <summary>Solo</summary>
 
 #### Ewch! *(2026)*
-**Double Bell Trumpet**  
+**Double-Bell Trumpet**  
 Duration: ca. 15’
 : Co-composed with Lucy Humphris. 
 : First performance TBC.
