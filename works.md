@@ -8,6 +8,12 @@ layout: page
 <details class="works-group" markdown="1">
 <summary>Solo</summary>
 
+#### Ewch! *(2026)*
+**Double Bell Trumpet**  
+Duration: ca. 15’
+: Co-composed with Lucy Humphris. 
+: First performance TBC.
+
 #### Whisht! *(2026)*
 **Flute**  
 Duration: ca. 10’
