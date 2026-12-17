@@ -22,7 +22,7 @@ January 2027 | WDR 3 Studio Neue Musik
 ## Previous
 
 23 September 2026
-Publication of inaugural artist's manifesto, [*Composition as an Unfolding Method of Ontological Enquiry*](https://www.bethanmorganwilliams.com/manifesto/).
+: Publication of inaugural artist's manifesto, [available here](https://www.bethanmorganwilliams.com/manifesto/).
 
 12 September 2026
 : Performance of _Strumble Head_ by Luke Tyrrell @ St Anne's Church, Limehouse (UK).
