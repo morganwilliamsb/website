@@ -6,7 +6,7 @@ layout: page
 ## Coming Up
 
 January 2027 | WDR 3 Studio Neue Musik
-: Radio feature on Bethan's music, including an interview with Karl Ludwig (DE). Broadcast date to be announced.
+: Radio feature on Bethan's music, including an interview with Karl Ludwig. Broadcast date to be announced.
 
 5 February 2027
 : Performance of _Dog in the Moon_ by Axel Porath & Dirk Rothbrust @ Hochschule für Künste Bremen (DE). [Find out more](https://www.musikfabrik.eu/en/calendar/hochschule-fuer-kuenste-bremen/)
