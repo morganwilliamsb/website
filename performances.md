@@ -12,7 +12,7 @@ layout: page
 : A Portrait Concert – An evening with Bethan Morgan-Williams and Ensemble Musikfabrik (cond. Christian Eggen) @ Studio des Ensemble Musikfabrik, Köln (DE). [Find out more](https://www.musikfabrik.eu/en/calendar/montagskonzert-portraitkonzert-bethan-morgan-williams/)
 
 5 June 2027
-: Performance of _ILDIO_ by Ensemble Musikfabrik (cond. Peter Rundel) @ WDR Köln (DE).
+: Performance of _ILDIO_ by Ensemble Musikfabrik (cond. TBC) @ WDR Köln (DE).
 
 ---
 
