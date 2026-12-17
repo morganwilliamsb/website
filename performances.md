@@ -6,7 +6,7 @@ layout: page
 ## Coming Up
 
 5 February 2027
-: Performance of _Dog in the Moon_ by Axel Porath & Dirk Rothbrust @ Hochschule für Künste Bremen. [Find out more](https://www.musikfabrik.eu/en/calendar/hochschule-fuer-kuenste-bremen/)
+: Performance of _Dog in the Moon_ by Axel Porath & Dirk Rothbrust @ Hochschule für Künste Bremen (DE). [Find out more](https://www.musikfabrik.eu/en/calendar/hochschule-fuer-kuenste-bremen/)
 
 22 February 2027
 : A Portrait Concert – An evening with Bethan Morgan-Williams and Ensemble Musikfabrik (cond. Christian Eggen) @ Studio des Ensemble Musikfabrik, Köln (DE). [Find out more](https://www.musikfabrik.eu/en/calendar/montagskonzert-portraitkonzert-bethan-morgan-williams/)
