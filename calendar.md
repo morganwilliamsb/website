@@ -46,7 +46,7 @@ January 2027 | WDR 3 Studio Neue Musik
 : World premiere of _Whisht!_ by Richard Craig @ Pontio, Bangor (UK).
 
 23 January 2026
-: Publication of an interview with Tim Rutherford-Johnson for his [*Purposeful Listening* series](https://purlis.substack.com/p/purposeful-listening-7).
+: Publication of an interview with Tim Rutherford-Johnson for his _Purposeful Listening_ series, [available here](https://purlis.substack.com/p/purposeful-listening-7).
 
 17 January 2026
 : World premiere of _Digon!_ by ensemble mosaik (cond. Max Murray) @ Ultraschall – Radialsystem, Berlin (DE).
