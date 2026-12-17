@@ -21,4 +21,4 @@ Bethan's work has been commissioned and performed by leading international soloi
 
 Current collaborators are Lucy Humphris (double-bell trumpet), Sarah Saviet and Joseph Houston (violin & piano), and Richard Craig (contrabass flute).
 
-Details of upcoming performances are available [here](/performances.html).
+Details of upcoming performances are available [here](/calendar.html).
